@@ -1,94 +1,30 @@
-<h1 align="center">
-  :wave: Hey, I'm Devendra Darji Full Stack Developer.
-</h1>
-<p align="center">This is the place where I open source stuff and break things :rofl:</p>
+# Hi, I'm Devendra Darji 👋
 
+**Senior Backend Engineer** · Python · Django · FastAPI · AWS Serverless · Microservices
 
-<h3>
-  :man_technologist: &nbsp;&nbsp;&nbsp;&nbsp;About Me
-</h3>
+I build scalable, cloud-native backend systems. 5+ years across InsurTech and enterprise document management.
 
-<div>
-  <p>I'm a <b>software engineer</b> and <b>data scientist</b> based in India. I love exploring the computer science field and all kinds of problem-solving things online and I'm ready for discussions and making new projects.</p><br/>
-<ul>
-  <li>
-    :bookmark: :computer: I'm Software Enginner at Digiqt Technolabs.
-  </li>
-  <li>
-    :bookmark: :seedling: I’m currently learning more on React, Python, and Data Science.
-  </li>
-  <li>
-    :bookmark: :trophy: Hackerrank [@devdarji](https://www.hackerrank.com/devdarji) 
-  </li>
-  <li>
-    :bookmark: :heart_eyes: DevFolio Website [@devendra_darji](https://dev.to/devendra_darji) 
-  </li>
-  <li>
-    :bookmark: :book: Voracious Reader with interest in Python, Django, JavaScript and Data Science. 
-  </li>
-  <li>
-    :bookmark: :computer: Currently working on Python, Django, Node.js, React.js. 
-  </li>
-  <li>
-    :bookmark: :email: How to reach me: darjidevendra3@gmail.com 
-  </li>
-</ul>
-</div>
-</br>
-<h3>
-  :handshake: &nbsp;&nbsp;&nbsp;&nbsp;Connect with me
-</h3>
-</br>
-<div align="center">
-  <a href="https://twitter.com/_devenofficial_">
-    <img height="30" src="https://github.frapsoft.com/social/twitter.png">
-  </a>
-  <a href="https://github.com/Devdarji">
-    <img height="30" src="https://github.frapsoft.com/social/github.png">
-  </a>
-</div>
-</br>
+- 🔭 **Now:** Senior Software Engineer at **Logic Planet**, building **DocDefender** – an enterprise document management and redaction platform for NEC (UK & Australia) on AWS serverless (Lambda, API Gateway, SQS, DynamoDB, Cognito). Cut output file sizes by **90%+** for 1,100+ page documents.
+- 🏥 **Before:** Architected an IRDAI-compliant insurance claims platform for Zuno General Insurance at Digiqt Technolabs – **40% faster** claim processing, **65% lower** database load with Redis caching.
+- 🌱 **Learning:** distributed systems and system design at scale.
+- 📫 **Reach me:** darjidevendra3@gmail.com · [LinkedIn](https://www.linkedin.com/in/dev-darji/)
 
- <h3>
-  :hammer_and_wrench: &nbsp;&nbsp;&nbsp;&nbsp;Languages and Tools
-</h3></br>
+## 🛠️ Tech I work with
 
-<div align="center">
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/django/django.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-  <code><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png"></code>
-</div>
-</br>
+| Area | Tools |
+|---|---|
+| **Languages** | Python, SQL, JavaScript, Go (basic) |
+| **Backend** | Django, Django REST Framework, FastAPI, Node.js, REST APIs, Microservices |
+| **Cloud (AWS)** | Lambda, API Gateway, SQS, DynamoDB, S3, Cognito, IAM, CloudFormation, CloudWatch, EC2 |
+| **Data & Messaging** | PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ |
+| **DevOps** | Docker, Nginx, Gunicorn, Git, GitLab, GitHub Actions, Sentry |
+| **Frontend** | React.js |
 
-<div align="center">
-    <img height="200px" src="https://github-readme-stats-api-holic-x.vercel.app/api/top-langs/?username=Devdarji&theme=tokyonight&layout=compact&langs_count=8"/>
-</div>
+## 📌 Featured projects
 
-<h3>
-  :chart_with_upwards_trend: &nbsp;&nbsp;&nbsp;&nbsp;My GitHub Stats
-</h3>
-</br>
-
-<div align="center">
-  <img  width="40%" height="100%"src="https://github-readme-stats.vercel.app/api?username=Devdarji&show_icons=true&theme=tokyonight" alt="Devdarji" align="left" />
-  <img  width="40%" height="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Devdarji&theme=tokyonight" align="right"/>
-</div>
-</br></br></br></br>
-<div align="center">
-    <img width="100%" src="https://activity-graph.herokuapp.com/graph?username=Devdarji&theme=tokyonight"/>
-</div>
-
-<h3>
-  :calendar: &nbsp;&nbsp;&nbsp;&nbsp;Social
-</h3>
-</br>
-<p align="center">
-  <img alig src="https://github-profile-trophy.vercel.app/?username=Devdarji&column=6&rank=SSS,SS,S,AAA,AA,A,B,C" />
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| [**pyconfig-universal**](https://github.com/Devdarji/pyconfig-universal) | Configuration library: loads ENV / YAML / JSON / TOML / INI with schema validation, type conversion, environment awareness and hot reload | Python, pytest, GitHub Actions |
+| [**Audio-Transcription**](https://github.com/Devdarji/Audio-Transcription) | Transcribes audio locally with Whisper, extracts formatting rules from a PDF, and applies them with Gemini | FastAPI, Whisper, PyMuPDF, Gemini API |
+| [**Django-ChatGPT**](https://github.com/Devdarji/Django-ChatGPT) | Web app that generates code snippets from prompts using OpenAI | Django, OpenAI API |
+| [**Django-JWT-Authentication**](https://github.com/Devdarji/Django-JWT-Authentication) | JWT-based authentication for Django APIs | Django, JWT |
